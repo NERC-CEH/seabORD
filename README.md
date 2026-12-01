@@ -1,5 +1,9 @@
 # seabORD
 
+<br>
+<a href="https://doi.org/10.5281/zenodo.24723065"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24723065.svg" alt="DOI"></a>
+<br>
+
 ## Overview
 
 **seabORD** is an R package for predicting the demographic impacts of displacement and barrier effects from offshore renewable developments (ORDs) on seabird populations.
